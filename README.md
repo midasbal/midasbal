@@ -18,6 +18,7 @@ On the decryptForView path, an unseal failure (wrong key, tampered payload, malf
 - [`getoptimum/optimum-common#191`](https://github.com/getoptimum/optimum-common/pull/191) a reusable uint64 chain_id parser for the shared library, closing the tracking issue.
 - [`stellar/rs-soroban-sdk#2056`](https://github.com/stellar/rs-soroban-sdk/pull/2056) drifted `contractimport!` rustdoc examples corrected, a nonexistent wasm file and the wrong generated client name.
 - [`magicblock-labs/ephemeral-spl-token#132`](https://github.com/magicblock-labs/ephemeral-spl-token/pull/132) the shuttle close path derived the same PDA twice across its two token branches; collapsed it to one derivation, behavior-preserving.
+- [`giwa-io/node#49`](https://github.com/giwa-io/node/pull/49) the documented cleanup command expanded `./${DATA_DIR}` to `./` (the var is set only in `.env`, never exported to the shell), so `rm` refused it and the data dir was never cleaned; fixed to the literal path.
 
 ### `$` about
 
